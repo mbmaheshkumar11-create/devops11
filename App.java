@@ -3,4 +3,4 @@ public class App {
         System.out.println("Java Application Running Successfully");
     }
 }
-//Testing automatic Jenkins pipeline
+//Testing automatic build 3
